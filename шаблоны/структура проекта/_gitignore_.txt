@@ -1,0 +1,47 @@
+#Шаблон файла gitignore для проектов altium#
+#Поместить в корень проекта и переименовать в ".gitignore"#
+
+
+#Altium#
+*.SchDocPreview
+*.PcbDocPreview
+*.PrjPCBStructure
+
+*\__Previews
+*/History/*
+*\History
+
+*.Dat
+*.TLT
+*.REP
+*~$*
+
+
+# Compiled source #
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Packages #
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Logs and databases #
+*.log
+*.sql
+*.sqlite
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp

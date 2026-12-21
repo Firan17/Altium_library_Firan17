@@ -1,0 +1,25 @@
+#Altium#
+*.SchDocPreview
+*.PcbDocPreview
+*.PrjPCBStructure
+
+*\__Previews
+*/History/*
+*\History
+
+*.Dat
+*.TLT
+*.REP
+*~$*
+
+
+# Logs and databases #
+*.log
+*.sql
+*.sqlite
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp
